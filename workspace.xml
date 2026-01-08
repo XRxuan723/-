@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8bba30f6-1bed-4323-ba8d-c4a6abdc40d9" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="37agSK5DsZ0fzb73wzMni4rDdxv" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\powernode\Spring6\code\caishui" />
+      <recent name="D:\powernode\Spring6\code\caishui\src\main\java\com\invoice\util" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\powernode\Spring6\code\caishui\libs" />
+      <recent name="D:\powernode\Spring6\code\caishui\src\main\java\com\invoice\util" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.BankApplication">
+    <configuration name="InvoiceSystem" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.invoice.InvoiceSystem" />
+      <module name="caishui" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.invoice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BankApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="caishui" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.bank.BankApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.InvoiceSystem" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8bba30f6-1bed-4323-ba8d-c4a6abdc40d9" name="Changes" comment="" />
+      <created>1767146600355</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767146600355</updated>
+      <workItem from="1767146601953" duration="8783000" />
+      <workItem from="1767490042918" duration="112000" />
+      <workItem from="1767510457507" duration="338000" />
+      <workItem from="1767744823754" duration="1415000" />
+      <workItem from="1767746267261" duration="1727000" />
+      <workItem from="1767748028725" duration="4376000" />
+      <workItem from="1767753512058" duration="2087000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
